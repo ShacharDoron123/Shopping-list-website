@@ -19,7 +19,7 @@ function addToLIst(name, quantity){
 function display(){
     let temp = "";
     for (let i=0;i < list.length;i++){
-        temp += "<li> name: "+list[i].name+" quantity: "+list[i].quantity+"<button id='bought'>סמן כנקנה</button><button id='remove'>הסר</button></li>";
+        temp += "<li> name: "+list[i].name+" quantity: "+list[i].quantity+"<button id='bought' data-name='"+list[i].name+"'>סמן כנקנה</button><button id='remove' data-name='"+list[i].name+"'>הסר</button></li>";
     }
 
     document.getElementById("list").innerHTML = temp;
